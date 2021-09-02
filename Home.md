@@ -8,3 +8,5 @@ But he could be also helpful as a [cyborg - human (AI)] by working on an habitat
 
 
 Hope some people will join a discussion. This is also intended as a suggestion for a future movie..
+
+Make the human-beings aware of cyber technology risks.
